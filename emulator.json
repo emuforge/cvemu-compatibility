@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "cvemu",
+  "system": "colecovision",
+  "system_name": "ColecoVision",
+  "about": "A ColecoVision emulator in Rust, written from scratch, with its own OS7.",
+  "source": "emuforge/cvemu",
+  "docs": "/cvemu/",
+  "media": "/cvemu-compatibility/"
+}
